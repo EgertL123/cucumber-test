@@ -1,0 +1,20 @@
+{
+  "name": "cucumber-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "private": true,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "chai": "^6.2.1"
+  },
+  "dependencies": {
+    "puppeteer": "^24.30.0"
+  }
+}
